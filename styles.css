@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #14181c;
+    color: #9ab;
+    font-family: sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1b2228;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border-bottom: 1px solid #2c3440;
+    gap: 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 span {
+    color: #d10000;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav ul li a.ativo {
+    color: #d10000;
+    font-weight: bold;
+    border-bottom: 2px solid #d10000;
+}
+
+.header-search {
+    margin-left: auto;
+    position: relative;
+    display: flex;
+    max-width: 350px;
+    flex: 1;
+}
+
+.header-search input {
+    width: 100%;
+    padding: 10px;
+    background: #2c3440;
+    border: 1px solid #455a64;
+    color: #fff;
+    border-radius: 4px 0 0 4px;
+}
+
+.header-search button {
+    background: #d10000;
+    border: none;
+    padding: 0 15px;
+    color: #fff;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.layout-principal {
+    display: flex;
+    padding: 2rem 5%;
+    gap: 30px;
+}
+
+#pagina-favoritos {
+    padding: 2rem 5%;
+}
+
+.conteudo-central {
+    flex: 3;
+}
+
+.sidebar-cadastro {
+    flex: 1;
+    min-width: 280px;
+}
+
+.busca-local-container {
+    margin-bottom: 25px;
+}
+
+.busca-local-container input {
+    width: 100%;
+    padding: 12px;
+    background: #1b2228;
+    border: 1px solid #d10000;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1b2228;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #2c3440;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    border-color: #d10000;
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    background: #2c3440;
+}
+
+.card-info {
+    padding: 10px;
+    text-align: center;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.btn-estrela {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #455a64;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-estrela.favoritado {
+    color: #ffca28;
+}
+
+.btn-remover {
+    background: none;
+    border: 1px solid #ff4444;
+    color: #ff4444;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.75rem;
+}
+
+.form-container {
+    background: #1b2228;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #2c3440;
+    position: sticky;
+    top: 100px;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #2c3440;
+    border: 1px solid #455a64;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background: #d10000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid #2c3440;
+    margin-top: 2rem;
+}
+
+#btn-limpar-tudo {
+    background: none;
+    border: 1px solid #455a64;
+    color: #9ab;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 10px;
+}

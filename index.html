@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineKauê</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="notificacao-undo" style="display: none; position: fixed; top: 20px; left: 50%; transform: translateX(-50%); background: #1b2228; color: #fff; border: 1px solid #d10000; padding: 15px 25px; border-radius: 8px; z-index: 1000; box-shadow: 0 4px 15px rgba(0,0,0,0.5); align-items: center; gap: 15px;">
+        <span>Filme removido.</span>
+        <button id="btn-undo" style="background: #d10000; color: white; border: none; padding: 5px 12px; border-radius: 4px; cursor: pointer; font-weight: bold;">Desfazer</button>
+    </div>
+
+    <header>
+        <h1>Cine<span>Kauê</span></h1>
+        <nav>
+            <ul>
+                <li><a href="#" id="link-inicio" class="ativo">Início</a></li>
+                <li><a href="#" id="link-favoritos">Meus Favoritos</a></li>
+            </ul>
+        </nav>
+        <div class="header-search">
+            <input type="text" id="input-busca" placeholder="Buscar na web...">
+            <button id="btn-buscar">🔍</button>
+            <div id="loading" style="display: none; position: absolute; top: 45px; color: #d10000; font-size: 12px; font-weight: bold;">Buscando...</div>
+        </div>
+    </header>
+
+    <main>
+        <div id="pagina-inicio" class="layout-principal">
+            <div class="conteudo-central">
+                <section id="intro"><h2>Explore sua biblioteca</h2></section>
+                <section class="busca-local-container">
+                    <input type="text" id="input-filtro-local" placeholder="Filtrar meus filmes..." oninput="filtrarMeusFilmes()">
+                </section>
+                <section class="grid-container filmes-grid"></section> 
+            </div>
+            <aside class="sidebar-cadastro">
+                <div class="form-container">
+                    <h3>Cadastro Manual</h3>
+                    <form id="filme-form">
+                        <input type="text" id="input-titulo" placeholder="Título" required>
+                        <input type="number" id="input-ano" placeholder="Ano" required>
+                        <input type="url" id="input-poster" placeholder="URL da Imagem" required>
+                        <button type="submit">Adicionar Filme</button>
+                    </form>
+                </div>
+            </aside>
+        </div>
+
+        <div id="pagina-favoritos" style="display: none;">
+            <section id="intro"><h2>Sua Coleção Pessoal ⭐</h2></section>
+            <section class="busca-local-container">
+                <input type="text" id="input-filtro-favoritos" placeholder="Filtrar favoritos..." oninput="filtrarMeusFilmes()">
+            </section>
+            <section class="grid-container filmes-grid-favoritos"></section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 - CineKauê</p>
+        <div style="display: flex; justify-content: center; gap: 10px; margin-top: 10px;">
+            <button id="btn-limpar-tudo">Resetar Iniciais</button>
+            <button id="btn-esvaziar-lista" style="background: none; border: 1px solid #d10000; color: #d10000; padding: 5px 10px; cursor: pointer; border-radius: 4px;">Esvaziar Tudo</button>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
